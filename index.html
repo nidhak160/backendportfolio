@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nidha Fathima | Full Stack Developer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="index.css">
+  
+</head>
+<body class="relative z-10">
+
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="glow-blob w-[500px] h-[500px] top-[-100px] right-[-100px]"></div>
+    <div class="glow-blob w-[600px] h-[600px] bottom-[20%] left-[-200px]"></div>
+
+    <nav class="glass-nav fixed top-0 left-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tight text-white font-heading">
+                Nidha<span class="text-[var(--accent-primary)]">.Fathima</span>
+            </a>
+            
+            <ul class="hidden md:flex space-x-8 items-center font-medium text-sm text-[var(--text-muted)]">
+                <li><a href="#" class="hover:text-white transition-colors duration-200">Home</a></li>
+                <li><a href="#about" class="hover:text-white transition-colors duration-200">About</a></li>
+                <li><a href="#skills" class="hover:text-white transition-colors duration-200">Skills</a></li>
+                <li><a href="#projects" class="hover:text-white transition-colors duration-200">Projects</a></li>
+                <li><a href="#highlights" class="hover:text-white transition-colors duration-200">Highlights</a></li>
+                <li>
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl border border-[var(--accent-primary)] text-[var(--accent-primary)] hover:bg-[var(--accent-primary)] hover:text-black font-semibold transition-all duration-300 shadow-[0_0_15px_rgba(166,77,255,0.1)]">
+                        Contact Me
+                    </a>
+                </li>
+            </ul>
+
+            <button id="menu-toggle" class="md:hidden text-2xl text-white focus:outline-none">
+                <i class="bi bi-list"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-[#0d0a1a] border-b border-[var(--border-glass)] py-6 px-6">
+            <ul class="flex flex-col space-y-4 font-medium text-base text-[var(--text-muted)]">
+                <li><a href="#" class="mobile-link block hover:text-white">Home</a></li>
+                <li><a href="#about" class="mobile-link block hover:text-white">About</a></li>
+                <li><a href="#skills" class="mobile-link block hover:text-white">Skills</a></li>
+                <li><a href="#projects" class="mobile-link block hover:text-white">Projects</a></li>
+                <li><a href="#highlights" class="mobile-link block hover:text-white">Highlights</a></li>
+                <li><a href="#contact" class="mobile-link block text-[var(--accent-primary)] font-semibold">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="min-h-screen pt-32 pb-20 flex items-center relative z-20 max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+        
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div class="inline-block px-4 py-1.5 rounded-full glass-panel text-xs font-semibold tracking-wider text-[var(--accent-secondary)] uppercase">
+                Available for Freelance & Full-time Roles
+            </div>
+            <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-white tracking-tight leading-none">
+                Hello, I'm <br class="hidden sm:inline">
+                <span class="bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] bg-clip-text text-transparent neon-text-glow">Nidha Fathima</span>
+            </h1>
+            <h3 class="text-xl sm:text-2xl font-medium text-purple-300">
+                I build things as a <span id="typing-text" class="text-white border-r-2 border-[var(--accent-secondary)] pr-1"></span>
+            </h3>
+            <p class="text-lg text-[var(--text-muted)] max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                I'm a Full Stack Web Developer focused on building high-performance, clean, and responsive digital products. I specialize in bridging intuitive frontend user journeys with robust backend microservices.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center lg:justify-start pt-4">
+                <a href="#projects" class="px-8 py-4 rounded-xl bg-gradient-to-r from-[var(--accent-primary)] to-[#c27dff] text-white font-bold tracking-wide hover:shadow-[0_0_30px_rgba(166,77,255,0.4)] transition-all duration-300 transform hover:-translate-y-0.5">
+                    View My Work
+                </a>
+                <a href="#contact" class="px-8 py-4 rounded-xl glass-panel text-white font-semibold tracking-wide border border-[var(--border-glass)] hover:bg-white/5 transition-all duration-300">
+                    Let's Talk
+                </a>
+            </div>
+        </div>
+        
+       
+       <div class="profile-glow-wrapper">
+    <img src="./img/my.png" class="hero-image" alt="Profile">
+</div>
+       
+    </div>
+</section>
+
+    <section id="about" class="py-24 relative z-20 bg-[#0b0816]/60 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 reveal-element">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">About Me</h2>
+                <div class="w-16 h-1 mx-auto bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] rounded"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-base text-[var(--text-muted)] leading-relaxed">
+                    <p>
+                        Hello! I'm Nidha, a software engineer with an obsession for efficient logic architecture, scalable database schemas, and pristine interfaces. Turning structural specifications into clean, fluidly working ecosystems is what drives me daily.
+                    </p>
+                    <p>
+                        My typical engineering workflow spans writing modular reactive view components in JavaScript frameworks, designing decoupled REST architectural layers via Python web-frameworks, optimizing transactional processing speeds within production databases, and coordinating seamless container integration deployments.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 pt-4 text-sm font-semibold text-white">
+                        <div class="flex items-center space-x-2"><i class="bi bi-check-circle-fill text-[var(--accent-secondary)]"></i> <span>API Infrastructure Design</span></div>
+                        <div class="flex items-center space-x-2"><i class="bi bi-check-circle-fill text-[var(--accent-secondary)]"></i> <span>Full-Stack Development</span></div>
+                        <div class="flex items-center space-x-2"><i class="bi bi-check-circle-fill text-[var(--accent-secondary)]"></i> <span>Relational Data Pipelines</span></div>
+                        <div class="flex items-center space-x-2"><i class="bi bi-check-circle-fill text-[var(--accent-secondary)]"></i> <span>Automation Scripting</span></div>
+                    </div>
+                </div>
+                
+                <div class="glass-panel p-8 rounded-2xl space-y-6 border border-[var(--border-glass)]">
+                    <h3 class="text-xl font-bold text-white font-heading">Core Professional Focus</h3>
+                    <p class="text-[var(--text-muted)] text-sm leading-relaxed">
+                        I specialize primarily in the Python ecosystem and modern JavaScript architectures. By combining fast execution paradigms with dynamic state management systems, I aim to keep product delivery overhead low while guaranteeing zero performance regression.
+                    </p>
+                    <div class="p-4 rounded-xl bg-purple-950/20 border border-purple-500/10 text-center">
+                        <span class="text-3xl font-extrabold text-white block mb-1">95%+</span>
+                        <span class="text-xs uppercase tracking-wider text-[var(--text-muted)]">Code Test Coverage & Reliability Targets</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 relative z-20 max-w-7xl mx-auto px-6">
+        <div class="reveal-element">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Technical Proficiency</h2>
+                <div class="w-16 h-1 mx-auto bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] rounded"></div>
+            </div>
+
+            <div class="flex flex-wrap gap-3 justify-center max-w-4xl mx-auto mb-16">
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="fa-brands fa-html5 text-orange-500 text-lg"></i> HTML5</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="fa-brands fa-css3-alt text-blue-500 text-lg"></i> CSS3</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="fa-brands fa-bootstrap text-purple-500 text-lg"></i> Bootstrap</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="fa-brands fa-js text-yellow-400 text-lg"></i> JavaScript</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="fa-brands fa-react text-cyan-400 text-lg"></i> React.js</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="fa-brands fa-python text-yellow-500 text-lg"></i> Python</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="bi bi-box-seam text-green-400 text-lg"></i> Django</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="bi bi-cloud-arrow-down text-purple-400 text-lg"></i> REST API</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="bi bi-database text-blue-400 text-lg"></i> MySQL</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="bi bi-database-fill text-indigo-400 text-lg"></i> PostgreSQL</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="fa-brands fa-git-alt text-orange-600 text-lg"></i> Git</span>
+                <span class="px-5 py-2.5 rounded-xl glass-panel text-sm font-semibold text-white flex items-center gap-2 hover:bg-white/5 transition-colors"><i class="fa-brands fa-github text-white text-lg"></i> GitHub</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="glass-panel p-6 rounded-xl border border-[var(--border-glass)]">
+                    <div class="flex justify-between font-semibold mb-2">
+                        <span class="text-white">Python Core & Functional Automation</span>
+                        <span class="text-[var(--accent-primary)]">90%</span>
+                    </div>
+                    <div class="w-full bg-[#1b152e] h-2.5 rounded-full overflow-hidden">
+                        <div class="bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] h-full rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-6 rounded-xl border border-[var(--border-glass)]">
+                    <div class="flex justify-between font-semibold mb-2">
+                        <span class="text-white">Django Web Framework Architecture</span>
+                        <span class="text-[var(--accent-primary)]">85%</span>
+                    </div>
+                    <div class="w-full bg-[#1b152e] h-2.5 rounded-full overflow-hidden">
+                        <div class="bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] h-full rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-6 rounded-xl border border-[var(--border-glass)]">
+                    <div class="flex justify-between font-semibold mb-2">
+                        <span class="text-white">React.js Single-Page Architectures</span>
+                        <span class="text-[var(--accent-primary)]">75%</span>
+                    </div>
+                    <div class="w-full bg-[#1b152e] h-2.5 rounded-full overflow-hidden">
+                        <div class="bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] h-full rounded-full" style="width: 75%"></div>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-6 rounded-xl border border-[var(--border-glass)]">
+                    <div class="flex justify-between font-semibold mb-2">
+                        <span class="text-white">Relational Storage Modeling (MySQL/Postgres)</span>
+                        <span class="text-[var(--accent-primary)]">80%</span>
+                    </div>
+                    <div class="w-full bg-[#1b152e] h-2.5 rounded-full overflow-hidden">
+                        <div class="bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] h-full rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 relative z-20 bg-[#0b0816]/60 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 reveal-element">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Featured Work</h2>
+                <div class="w-16 h-1 mx-auto bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="glass-panel rounded-2xl overflow-hidden border border-[var(--border-glass)] flex flex-col hover:transform hover:-translate-y-2 transition-all duration-300 neon-border-glow group">
+                    <div class="h-52 w-full overflow-hidden bg-purple-950/40 relative">
+                        <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&q=80&w=600" alt="Smart Traffic Management System Image" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#120c20] to-transparent opacity-80"></div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-1 flex flex-col justify-between">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white font-heading tracking-tight flex items-center gap-2">
+                                🚦 AI Traffic Agent – Smart Management System
+                            </h3>
+                            <p class="text-sm text-[var(--text-muted)] leading-relaxed">
+                                Engineered an automated city grid traffic coordination application. Integrated live telemetry monitoring data matrices, manual override controllers, algorithmic threshold routing rules, and OpenCV-based vision metrics tracking vehicle saturation in real-time.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-950/60 text-purple-300 border border-purple-500/20">Python</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-950/60 text-purple-300 border border-purple-500/20">Django</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-950/60 text-purple-300 border border-purple-500/20">OpenCV</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-950/60 text-purple-300 border border-purple-500/20">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-panel rounded-2xl overflow-hidden border border-[var(--border-glass)] flex flex-col hover:transform hover:-translate-y-2 transition-all duration-300 neon-border-glow group">
+                    <div class="h-52 w-full overflow-hidden bg-purple-950/40 relative">
+                        <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&q=80&w=600" alt="Recruitment System Image" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#120c20] to-transparent opacity-80"></div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-1 flex flex-col justify-between">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white font-heading tracking-tight flex items-center gap-2">
+                                🤖 AI Human Resource & Recruitment Hub
+                            </h3>
+                            <p class="text-sm text-[var(--text-muted)] leading-relaxed">
+                                Constructed a multi-tenant corporate candidate pipeline system including automated validation workflows. Features asynchronous processing engines to extract textual resume skills vectors, parse metadata parameters, and score candidate-to-position fit matches.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-950/60 text-purple-300 border border-purple-500/20">React.js</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-950/60 text-purple-300 border border-purple-500/20">Django Rest Framework</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-950/60 text-purple-300 border border-purple-500/20">NLP Parsing</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-950/60 text-purple-300 border border-purple-500/20">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="py-24 relative z-20 bg-[#0b0816]/60 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 reveal-element">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Get In Touch</h2>
+                <div class="w-16 h-1 mx-auto bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] rounded"></div>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
+                <div class="md:col-span-5 glass-panel p-8 rounded-2xl border border-[var(--border-glass)] flex flex-col justify-between space-y-8">
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-bold text-white font-heading">Project Discussion & Collaboration</h3>
+                        <p class="text-sm text-[var(--text-muted)] leading-relaxed">
+                            Have an application concept or functional prototype platform you need mapped, written, or scaled into production deployment? Drop a direct wire details ping here.
+                        </p>
+                    </div>
+                    
+                    <div class="space-y-4 text-sm font-medium text-white">
+                        <div class="flex items-center space-x-3">
+                            <i class="bi bi-envelope text-[var(--accent-primary)] text-lg"></i>
+                            <span>nidhafathima.dev@gmail.com</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="bi bi-geo-alt text-[var(--accent-primary)] text-lg"></i>
+                            <span>Remote / Worldwide Execution</span>
+                        </div>
+                    </div>
+
+                    <div class="flex space-x-4 pt-4 border-t border-purple-950/60">
+                        <a href="#" class="w-10 h-10 rounded-xl glass-panel border border-[var(--border-glass)] flex items-center justify-center text-lg text-[var(--text-muted)] hover:text-white hover:border-[var(--accent-primary)] transition-all duration-300"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-xl glass-panel border border-[var(--border-glass)] flex items-center justify-center text-lg text-[var(--text-muted)] hover:text-white hover:border-[var(--accent-primary)] transition-all duration-300"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-xl glass-panel border border-[var(--border-glass)] flex items-center justify-center text-lg text-[var(--text-muted)] hover:text-white hover:border-[var(--accent-primary)] transition-all duration-300"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <form class="md:col-span-7 glass-panel p-8 rounded-2xl border border-[var(--border-glass)] flex flex-col justify-between space-y-4" onsubmit="event.preventDefault(); alert('Message simulation dispatched securely.');">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-2">Your Name</label>
+                            <input type="text" required placeholder="Enter Your Name" class="w-full bg-[#130f24] border border-[var(--border-glass)] p-3.5 rounded-xl text-sm text-white focus:outline-none focus:border-[var(--accent-primary)] transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-2">Email Address</label>
+                            <input type="email" required placeholder="Enter Your Email" class="w-full bg-[#130f24] border border-[var(--border-glass)] p-3.5 rounded-xl text-sm text-white focus:outline-none focus:border-[var(--accent-primary)] transition-colors">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-2">Phone Identifier</label>
+                        <input type="text" required pattern="[6789][0-9]{9}" title="Must be a valid 10-digit number starting with 6, 7, 8, or 9" placeholder="Enter Your Number" class="w-full bg-[#130f24] border border-[var(--border-glass)] p-3.5 rounded-xl text-sm text-white focus:outline-none focus:border-[var(--accent-primary)] transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-2">Message Specification Payload</label>
+                        <textarea required rows="4" placeholder="Outline your functional objective specs here..." class="w-full bg-[#130f24] border border-[var(--border-glass)] p-3.5 rounded-xl text-sm text-white focus:outline-none focus:border-[var(--accent-primary)] transition-colors resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-secondary)] text-black font-bold tracking-wide hover:shadow-[0_0_25px_rgba(166,77,255,0.3)] transition-all duration-300">
+                        Dispatch Transmission
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 text-center text-xs text-[var(--text-muted)] border-t border-[var(--border-glass)] bg-[#07050e] relative z-20">
+        <p>&copy; 2026 Nidha Fathima. All Engineering Rights Reserved.</p>
+    </footer>
+
+    <script>
+
+        // 1. Mobile Menu Toggle Control
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Typing String Multi-Array Engine
+        const words = ["Python Full Stack Engineer.", "Django Backend Developer.", "React Interface Builder."];
+        let wordIdx = 0, charIdx = 0, isDeleting = false;
+        const typingSpeed = 100, erasingSpeed = 50, delayBetween = 2000;
+        const targetElement = document.getElementById("typing-text");
+
+        function executeTypingPattern() {
+            const currentString = words[wordIdx];
+            if (isDeleting) {
+                targetElement.textContent = currentString.substring(0, charIdx - 1);
+                charIdx--;
+            } else {
+                targetElement.textContent = currentString.substring(0, charIdx + 1);
+                charIdx++;
+            }
+
+            if (!isDeleting && charIdx === currentString.length) {
+                isDeleting = true;
+                setTimeout(executeTypingPattern, delayBetween);
+            } else if (isDeleting && charIdx === 0) {
+                isDeleting = false;
+                wordIdx = (wordIdx + 1) % words.length;
+                setTimeout(executeTypingPattern, 500);
+            } else {
+                setTimeout(executeTypingPattern, isDeleting ? erasingSpeed : typingSpeed);
+            }
+        }
+        document.addEventListener("DOMContentLoaded", () => setTimeout(executeTypingPattern, 1000));
+
+        // 3. Scroll Reveal Engine Observer Pattern
+        const intersectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.reveal-element').forEach(element => {
+            intersectionObserver.observe(element);
+        });
+
+        // 4. Mathematical Floating Node Interactive Canvas (Particle Network)
+        const canvas = document.getElementById("particle-canvas");
+        const ctx = canvas.getContext("2d");
+        let nodesArray = [];
+
+        function setCanvasDynamicDimensions() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        setCanvasDynamicDimensions();
+        window.addEventListener("resize", setCanvasDynamicDimensions);
+
+        class InteractiveNode {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.vectorX = (Math.random() - 0.5) * 0.4;
+                this.vectorY = (Math.random() - 0.5) * 0.4;
+                this.radius = Math.random() * 1.5 + 0.5;
+            }
+            update() {
+                this.x += this.vectorX;
+                this.y += this.vectorY;
+                if (this.x < 0 || this.x > canvas.width) this.vectorX *= -1;
+                if (this.y < 0 || this.y > canvas.height) this.vectorY *= -1;
+            }
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = "rgba(166, 77, 255, 0.3)";
+                ctx.fill();
+            }
+        }
+
+        function buildNodeTopology() {
+            const density = Math.floor((canvas.width * canvas.height) / 16000);
+            nodesArray = [];
+            for (let i = 0; i < Math.min(density, 80); i++) {
+                nodesArray.push(new InteractiveNode());
+            }
+        }
+        buildNodeTopology();
+
+        function renderNodeLoop() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < nodesArray.length; i++) {
+                nodesArray[i].update();
+                nodesArray[i].draw();
+                
+                for (let j = i + 1; j < nodesArray.length; j++) {
+                    const dx = nodesArray[i].x - nodesArray[j].x;
+                    const dy = nodesArray[i].y - nodesArray[j].y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < 110) {
+                        ctx.beginPath();
+                        ctx.moveTo(nodesArray[i].x, nodesArray[i].y);
+                        ctx.lineTo(nodesArray[j].x, nodesArray[j].y);
+                        ctx.strokeStyle = `rgba(166, 77, 255, ${0.15 - distance/110})`;
+                        ctx.lineWidth = 0.6;
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(renderNodeLoop);
+        }
+        renderNodeLoop();
+    </script>
+</body>
+</html>
